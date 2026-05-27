@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pine & Bean</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="site_header">
+      <nav class="nav_top">
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact</a></li>
+          <li id="cart">
+            <a href="#"
+              ><i
+                class="fa-solid fa-bag-shopping fa-xl"
+                style="color: rgb(62, 42, 25)"
+              ></i
+            ></a>
+            <span id="cart_count" hidden>0</span>
+          </li>
+        </ul>
+      </nav>
+      <div class="logo">
+        <img
+          class="logo_img"
+          src="img/logo.png"
+          alt="shop logo.pine & coffee"
+        />
+      </div>
+    </header>
+
+    <!-- choose coffee beans -->
+    <main class="product">
+      <div class="product_img">
+        <img src="img/coffee_beans.png" alt="coffee beans" />
+      </div>
+
+      <div class="product_options">
+        <h3 class="beans_name">Pine Special blend</h3>
+        <label for="weight_select">Weight:</label><br />
+        <select name="weight" id="weight_select">
+          <option value="">--Please select--</option>
+          <option value="10">100g / $10</option>
+          <option value="20">250g / $20</option>
+          <option value="38">500g / $38</option>
+        </select>
+        <br /><br />
+        <label for="grind_select">Grind level:</label><br />
+        <select name="grind" id="grind_select">
+          <option value="">--Please select--</option>
+          <option value="whole_bean">Whole bean</option>
+          <option value="espresso">Espresso</option>
+          <option value="filter">Filter</option>
+          <option value="plunger">Plunger</option>
+          <option value="aero_press">Aero press</option>
+        </select>
+        <br /><br />
+        <label for="quantity">Quantity:</label><br />
+        <input type="number" name="quantity" id="quantity" value="1" min="1" />
+        <button id="add_btn">Add to cart</button>
+        <p id="alert_message" hidden>
+          ! Please select Weight and Grind level !
+        </p>
+        <p>Subtotal: $<span id="subtotal">0</span></p>
+      </div>
+      <div class="description">
+        <p>Description</p>
+        <p>
+          Our Special Blend has been completely reimagined - a silky embrace of
+          milk chocolate & toasted hazelnuts, with sun-dried fruit and brown
+          sugar sweetness, lifted by a gentle, balanced acidity.
+        </p>
+      </div>
+    </main>
+
+    <footer class="site_footer">
+      <div>
+        <nav class="nav_bottom">
+          <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p>123 Queen street, Auckland CBD, New Zealand</p>
+    </footer>
+  </body>
+</html>
